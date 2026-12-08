@@ -1,4 +1,4 @@
-const CONTACT_EMAIL = "hola@tudominio.com";
+const CONTACT_EMAIL = "elisaulac@ufps.edu.co";
 
 const menuToggle = document.querySelector('.menu-toggle');
 const mainNav = document.querySelector('.main-nav');
