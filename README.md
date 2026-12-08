@@ -1,15 +1,14 @@
 # Engrane Labs
 
-Landing page para Engrane Labs, negocio de software y automatizaciones. Sitio estático, adaptable a móvil y sin dependencias de compilación.
+Landing page estática, adaptable a móvil y sin dependencias de compilación.
 
-## Ver el sitio
+## Publicación
 
-Abre `index.html` en un navegador o publica el repositorio con GitHub Pages (Settings → Pages → deploy from a branch → `main` / root).
+GitHub Pages puede publicar desde `main` / root. El emblema vectorial del sitio está en `assets/engrane-mark.svg`.
 
-## Personalización pendiente
+## Personalización
 
-- En `script.js`, reemplaza `hola@tudominio.com` en `CONTACT_EMAIL` por el correo real del negocio. El formulario abrirá el cliente de correo de la persona con el mensaje listo.
-- Actualiza la descripción, los servicios y el contenido de `index.html` según la oferta real de Engrane Labs.
-- La tipografía se carga desde Google Fonts; si prefieres no usar servicios externos, elimina el enlace de Google Fonts de `index.html` y la importación inicial de `styles.css`.
-
-El formulario es solo frontend y usa `mailto:`; no almacena ni envía datos a un servidor.
+- El formulario abre el cliente de correo mediante `mailto:`; revisa `CONTACT_EMAIL` en `script.js` y confirma que sea el correo correcto.
+- Actualiza servicios y textos de `index.html` según la oferta real de Engrane Labs.
+- El emblema SVG es una ilustración vectorial creada para combinar con la referencia visual. Si quieres usar tu imagen original sin cambios, agrégala al repositorio y reemplaza la ruta del `img.hero-logo` en `index.html`.
+- Las fuentes se cargan desde Google Fonts; puedes quitar sus enlaces si prefieres fuentes del sistema.
